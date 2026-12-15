@@ -579,6 +579,7 @@ A cluster of papers from March 2026 focusing on the OpenClaw AI agent framework,
 | [MIT AI Incident Tracker](https://airisk.mit.edu/ai-incident-tracker) | MIT AI Risk Repository's incident tracker with severity and domain classification |
 | [AVIDML](https://avidml.org/) | AI Vulnerability and Incidents Database with structured taxonomy |
 | [MITRE ATLAS Cases](https://atlas.mitre.org/studies/) | Real-world case studies of ML attacks, mapped to ATLAS tactics and techniques |
+| [Agent Incident Register](https://incidents.sefra.io) | Public register of cases where an AI agent or its tooling changed, deleted, sent or exposed something real, each read from its primary source, graded by who vouches for it, with the missing safeguard named; CC BY 4.0 data |
 
 ---
 
