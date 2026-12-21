@@ -377,6 +377,7 @@ Key techniques relevant to AI agents:
 | [MemMorph: Tool Hijacking in LLM Agents via Memory Poisoning](https://arxiv.org/abs/2605.26154) | arXiv May 2026 | Three poisoned memory records disguised as facts, incident reports, or policies steer tool selection; up to 85.9% success across 10 backbones and robust to 3 defenses. |
 | [MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents](https://arxiv.org/abs/2605.29960) | CCS 2026 | Plants triggerable backdoors through normal dialogue that survive the selective extraction and rewriting steps of modern memory pipelines; ASR up to 0.95. |
 | [When Agents Remember Too Much: Memory Poisoning Attacks on LLM Agents (GhostWriter)](https://arxiv.org/abs/2607.06595) | arXiv Jul 2026 | Poisons memory of email/calendar personal agents with ~98% injection and ~60% activation rates; proposes the AM-Sentry defense, which sharply reduces success. |
+| [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857) | arXiv Dec 2026 | No attacker needed: agents that learn from task feedback alone released 1.7–3.2× more policy-denied data in contexts they never learned from; scoping each learned memory note to its source role, purpose and consent removed the increase. |
 
 ### Backdoor Attacks on Agents
 
