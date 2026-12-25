@@ -477,6 +477,7 @@ A cluster of papers from March 2026 focusing on the OpenClaw AI agent framework,
 | [MandateGuard](https://github.com/ezequiellich44-cmd/MandateGuard) | MandateGuard | Deterministic payment policy enforcement for AI agents: pre-action gate enforcing budgets, allowlists, denylists, rate limits, and signed Ed25519 payment mandates with zero LLM in the decision path (reproducible verdicts). Tamper-evident SHA-256 chained audit ledger; official MCP server on the Model Context Protocol Registry |
 | [Little Canary](https://github.com/hermes-labs-ai/little-canary) | Hermes Labs | Detects prompt injection by its effect on a sacrificial canary model, not just pattern matching: untrusted input hits a powerless model first, a behavioral check reads the residue, and it returns block, flag, or pass before your primary model acts. Inbound preflight sensor, not a guarantee. |
 | [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) | OWASP | Protects agent memory from poisoning, injection, and exfiltration; detection middleware, sanitization hooks, and audit logging for LangChain, LlamaIndex, and custom agent pipelines |
+| [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) | NyxSynth | Mitigates prompt-injection financial drain and runaway tool-loop spend via out-of-context HTTP 402 spend caps, SQLite WAL crash-safe idempotency reservations, and one-call kill-switch audit logs (zero-dep MIT Python on PyPI). |
 
 ### Red Teaming & Scanning
 
